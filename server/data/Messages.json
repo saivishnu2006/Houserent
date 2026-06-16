@@ -1,0 +1,74 @@
+[
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "d7a535e5ef1bc47111d8584e",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "d5fdc6f9cf7b93d5dfbe7496",
+    "CreatedAt": "2026-06-01T17:42:20.573Z",
+    "createdAt": "2026-06-01T17:42:20.573Z"
+  },
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "82a469e107cf502b8ad9997c",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "7a47b4e9733264ae134fefdc",
+    "CreatedAt": "2026-06-02T10:52:33.120Z",
+    "createdAt": "2026-06-02T10:52:33.120Z"
+  },
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "208095310a58c9c021659590",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "5f43ad71fec0caae4768161e",
+    "CreatedAt": "2026-06-02T10:54:35.712Z",
+    "createdAt": "2026-06-02T10:54:35.712Z"
+  },
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "b860c2910ae93ce61de60e4d",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "8320b069bd6ac3a2e527e7a8",
+    "CreatedAt": "2026-06-02T11:07:40.543Z",
+    "createdAt": "2026-06-02T11:07:40.543Z"
+  },
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "ee7865984cf9526f0d9d57fd",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "e8173d16362b40ecb3c4f78f",
+    "CreatedAt": "2026-06-02T11:11:13.410Z",
+    "createdAt": "2026-06-02T11:11:13.410Z"
+  },
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "03273930b01ef993d2556d03",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "088bf4a39384eaff17955deb",
+    "CreatedAt": "2026-06-02T11:18:56.683Z",
+    "createdAt": "2026-06-02T11:18:56.683Z"
+  },
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "c60bb6888c36c68793cf3e91",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "00b2abe4630d9542f4fa88a0",
+    "CreatedAt": "2026-06-05T11:27:57.527Z",
+    "createdAt": "2026-06-05T11:27:57.527Z"
+  },
+  {
+    "SenderUserID": "0ea2fa7f0499347aea80b3f3",
+    "ReceiverUserID": "b9012d3c93945494308873e2",
+    "PropertyID": "2a4f67bde49fec3ae7c5a97a",
+    "MessageText": "Hello Alexander, I just booked your tech loft! Looking forward to it.",
+    "_id": "7121a9117462eea5662ad86d",
+    "CreatedAt": "2026-06-05T11:48:19.725Z",
+    "createdAt": "2026-06-05T11:48:19.725Z"
+  }
+]

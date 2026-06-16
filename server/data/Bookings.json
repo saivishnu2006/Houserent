@@ -1,0 +1,306 @@
+[
+  {
+    "PropertyID": "dcf13575a8b0754c24a95e3f",
+    "TenantID": "88d83daf28574631a1be6313",
+    "StartDate": "2026-06-15",
+    "EndDate": "2026-06-20",
+    "Status": "Confirmed",
+    "BookingID": "334b0d084c77c06e67d8bb54",
+    "CreatedAt": "2026-06-01T16:08:34.323Z",
+    "createdAt": "2026-06-01T16:08:34.323Z"
+  },
+  {
+    "PropertyID": "61f5f6668d187e785d39641f",
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Pending",
+    "BookingID": "c0ab5166d70c7553684498fa",
+    "CreatedAt": "2026-06-01T17:41:25.722Z",
+    "createdAt": "2026-06-01T17:41:25.722Z"
+  },
+  {
+    "PropertyID": "cbdcdaac311f738b508a2420",
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Pending",
+    "BookingID": "c2628e10e7df1a232251fe2e",
+    "CreatedAt": "2026-06-01T17:41:53.652Z",
+    "createdAt": "2026-06-01T17:41:53.652Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Gachibowli, Hyderabad",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "d7a535e5ef1bc47111d8584e",
+      "CreatedAt": "2026-06-01T17:42:20.447Z",
+      "createdAt": "2026-06-01T17:42:20.447Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "e97e56439aaca6d83900f3c0",
+    "CreatedAt": "2026-06-01T17:42:20.546Z",
+    "createdAt": "2026-06-01T17:42:20.546Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Gachibowli, Hyderabad",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "82a469e107cf502b8ad9997c",
+      "CreatedAt": "2026-06-02T10:52:33.016Z",
+      "createdAt": "2026-06-02T10:52:33.016Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "0ce4e2c92f92067daf430c70",
+    "CreatedAt": "2026-06-02T10:52:33.096Z",
+    "createdAt": "2026-06-02T10:52:33.096Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Gachibowli, Hyderabad",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "208095310a58c9c021659590",
+      "CreatedAt": "2026-06-02T10:54:35.611Z",
+      "createdAt": "2026-06-02T10:54:35.611Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "b2efee3838b8e30a3252b679",
+    "CreatedAt": "2026-06-02T10:54:35.689Z",
+    "createdAt": "2026-06-02T10:54:35.689Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Gachibowli, Hyderabad",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "b860c2910ae93ce61de60e4d",
+      "CreatedAt": "2026-06-02T11:07:40.451Z",
+      "createdAt": "2026-06-02T11:07:40.451Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "c4a553b1c7ede5607be670ea",
+    "CreatedAt": "2026-06-02T11:07:40.526Z",
+    "createdAt": "2026-06-02T11:07:40.526Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Gachibowli, Hyderabad",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "ee7865984cf9526f0d9d57fd",
+      "CreatedAt": "2026-06-02T11:11:13.309Z",
+      "createdAt": "2026-06-02T11:11:13.309Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "1ca6262b7a25d01e7609366a",
+    "CreatedAt": "2026-06-02T11:11:13.391Z",
+    "createdAt": "2026-06-02T11:11:13.391Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Austin, TX",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "03273930b01ef993d2556d03",
+      "CreatedAt": "2026-06-02T11:18:56.581Z",
+      "createdAt": "2026-06-02T11:18:56.581Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "2a8a03e9cc97ed193e3184b8",
+    "CreatedAt": "2026-06-02T11:18:56.664Z",
+    "createdAt": "2026-06-02T11:18:56.664Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Austin, TX",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "AdType": "Rent",
+      "Address": "Austin, TX",
+      "OwnerContact": "512-555-0100",
+      "Amount": 3000,
+      "AdditionalDetails": "Beautiful penthouse with pool, gym and smart features.",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "c60bb6888c36c68793cf3e91",
+      "CreatedAt": "2026-06-05T11:27:57.437Z",
+      "createdAt": "2026-06-05T11:27:57.437Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "4aa255e79790f7d6d54335b7",
+    "CreatedAt": "2026-06-05T11:27:57.511Z",
+    "createdAt": "2026-06-05T11:27:57.511Z"
+  },
+  {
+    "PropertyID": {
+      "OwnerID": "b9012d3c93945494308873e2",
+      "Title": "Austin Tech Loft Penthouse",
+      "Description": "Beautiful penthouse with pool, gym and smart features.",
+      "Location": "Austin, TX",
+      "RentAmount": 3000,
+      "PropertyType": "Apartment",
+      "AdType": "Rent",
+      "Address": "Austin, TX",
+      "OwnerContact": "512-555-0100",
+      "Amount": 3000,
+      "AdditionalDetails": "Beautiful penthouse with pool, gym and smart features.",
+      "FurnishingStatus": "Furnished",
+      "Bedrooms": 2,
+      "Size": 1200,
+      "Amenities": [
+        "Pool",
+        "Gym",
+        "AC",
+        "Garage"
+      ],
+      "Images": [
+        "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+      ],
+      "Status": "Available",
+      "PropertyID": "2a4f67bde49fec3ae7c5a97a",
+      "CreatedAt": "2026-06-05T11:48:19.643Z",
+      "createdAt": "2026-06-05T11:48:19.643Z"
+    },
+    "TenantID": "0ea2fa7f0499347aea80b3f3",
+    "StartDate": "2026-07-01",
+    "EndDate": "2026-07-15",
+    "Status": "Confirmed",
+    "BookingID": "945612269a2c84de63c4f821",
+    "CreatedAt": "2026-06-05T11:48:19.712Z",
+    "createdAt": "2026-06-05T11:48:19.712Z"
+  }
+]

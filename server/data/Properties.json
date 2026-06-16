@@ -1,0 +1,450 @@
+[
+  {
+    "OwnerID": "958dc8c440cc3cb8f84c8e07",
+    "Title": "The Oasis Glass Mansion",
+    "Description": "Indulge in unmatched luxury. This architectural marvel features double-height floor-to-ceiling glass windows, a private infinity pool, a subterranean wine cellar, and panoramic skyline views. Perfect for tech executives or diplomats seeking refined comfort.",
+    "Location": "Indiranagar, Bengaluru",
+    "RentAmount": 8500,
+    "PropertyType": "House",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 5,
+    "Size": 6500,
+    "Amenities": [
+      "Pool",
+      "Garage",
+      "Pet-friendly",
+      "Wine Cellar",
+      "Private Gym",
+      "24/7 Security"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "_id": "175ccb4d359957f1b4b652de",
+    "CreatedAt": "2026-06-01T16:08:04.379Z",
+    "createdAt": "2026-06-01T16:08:04.379Z"
+  },
+  {
+    "OwnerID": "958dc8c440cc3cb8f84c8e07",
+    "Title": "Urban Nest Penthouse",
+    "Description": "Sleek, sophisticated loft nestled in the heart of Downtown. Highlights include exposed brickwork, private elevator access, a wrap-around sky terrace, and a state-of-the-art chef's kitchen. Just steps away from Michelin-starred dining.",
+    "Location": "Bandra West, Mumbai",
+    "RentAmount": 4200,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Semi-Furnished",
+    "Bedrooms": 2,
+    "Size": 1800,
+    "Amenities": [
+      "Sky Terrace",
+      "Private Elevator",
+      "Chef Kitchen",
+      "Garage",
+      "Pet-friendly"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "_id": "7ceefdca57a9875445cd6cc8",
+    "CreatedAt": "2026-06-01T16:08:04.380Z",
+    "createdAt": "2026-06-01T16:08:04.380Z"
+  },
+  {
+    "OwnerID": "958dc8c440cc3cb8f84c8e07",
+    "Title": "Coastal Breeze Studio",
+    "Description": "Charming, sun-drenched beachside studio with private boardwalk access. Features warm oak accents, integrated smart storage solutions, a workspace alcove, and an oceanfront balcony to witness beautiful Pacific sunsets.",
+    "Location": "Hauz Khas, Delhi",
+    "RentAmount": 2600,
+    "PropertyType": "Studio",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 1,
+    "Size": 550,
+    "Amenities": [
+      "Oceanfront Balcony",
+      "Smart Storage",
+      "Beach Access",
+      "AC"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "Status": "Available",
+    "_id": "6695330e0a0617ac31fcd670",
+    "CreatedAt": "2026-06-01T16:08:04.381Z",
+    "createdAt": "2026-06-01T16:08:04.381Z"
+  },
+  {
+    "OwnerID": "b7572137759b5f1e09ef59ff",
+    "Title": "Modern Skyline Loft",
+    "Description": "Panoramic glass loft overlooking downtown skyline. Fully custom kitchen and pool.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3200,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 3,
+    "Size": 2200,
+    "Amenities": [
+      "Pool",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://example.com/skyline.jpg"
+    ],
+    "Status": "Available",
+    "_id": "dbb68b98ce4a3dc887447a60",
+    "CreatedAt": "2026-06-01T16:08:16.995Z",
+    "createdAt": "2026-06-01T16:08:16.995Z"
+  },
+  {
+    "OwnerID": "3e31373f60bfea8e8392e51b",
+    "Title": "Modern Skyline Loft",
+    "Description": "Panoramic glass loft overlooking downtown skyline. Fully custom kitchen and pool.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3200,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 3,
+    "Size": 2200,
+    "Amenities": [
+      "Pool",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://example.com/skyline.jpg"
+    ],
+    "Status": "Booked",
+    "PropertyID": "dcf13575a8b0754c24a95e3f",
+    "CreatedAt": "2026-06-01T16:08:34.310Z",
+    "createdAt": "2026-06-01T16:08:34.310Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Austin Tech Loft Penthouse",
+    "Description": "Beautiful penthouse with pool, gym and smart features.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 2,
+    "Size": 1200,
+    "Amenities": [
+      "Pool",
+      "Gym",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    ],
+    "Status": "Available",
+    "PropertyID": "61f5f6668d187e785d39641f",
+    "CreatedAt": "2026-06-01T17:41:25.626Z",
+    "createdAt": "2026-06-01T17:41:25.626Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Unapproved Property",
+    "Description": "Should not be allowed",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 1000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 1,
+    "Size": 500,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "8a0160e8bfa8f7aa99c830e7",
+    "CreatedAt": "2026-06-01T17:41:53.338Z",
+    "createdAt": "2026-06-01T17:41:53.338Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Austin Tech Loft Penthouse",
+    "Description": "Beautiful penthouse with pool, gym and smart features.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 2,
+    "Size": 1200,
+    "Amenities": [
+      "Pool",
+      "Gym",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    ],
+    "Status": "Available",
+    "PropertyID": "cbdcdaac311f738b508a2420",
+    "CreatedAt": "2026-06-01T17:41:53.529Z",
+    "createdAt": "2026-06-01T17:41:53.529Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Unapproved Property",
+    "Description": "Should not be allowed",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 1000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 1,
+    "Size": 500,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "0faa480a55160fc5a1a83b0f",
+    "CreatedAt": "2026-06-01T17:42:20.254Z",
+    "createdAt": "2026-06-01T17:42:20.254Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Austin Tech Loft Penthouse",
+    "Description": "Beautiful penthouse with pool, gym and smart features.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 2,
+    "Size": 1200,
+    "Amenities": [
+      "Pool",
+      "Gym",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    ],
+    "Status": "Booked",
+    "PropertyID": "d7a535e5ef1bc47111d8584e",
+    "CreatedAt": "2026-06-01T17:42:20.447Z",
+    "createdAt": "2026-06-01T17:42:20.447Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Unapproved Property",
+    "Description": "Should not be allowed",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 1000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 1,
+    "Size": 500,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "0a04717afa14ed582bea27e4",
+    "CreatedAt": "2026-06-02T10:52:32.871Z",
+    "createdAt": "2026-06-02T10:52:32.871Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Austin Tech Loft Penthouse",
+    "Description": "Beautiful penthouse with pool, gym and smart features.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 2,
+    "Size": 1200,
+    "Amenities": [
+      "Pool",
+      "Gym",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    ],
+    "Status": "Booked",
+    "PropertyID": "82a469e107cf502b8ad9997c",
+    "CreatedAt": "2026-06-02T10:52:33.016Z",
+    "createdAt": "2026-06-02T10:52:33.016Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Unapproved Property",
+    "Description": "Should not be allowed",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 1000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 1,
+    "Size": 500,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "3467d672d3fc371b765b93cb",
+    "CreatedAt": "2026-06-02T10:54:35.467Z",
+    "createdAt": "2026-06-02T10:54:35.467Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Austin Tech Loft Penthouse",
+    "Description": "Beautiful penthouse with pool, gym and smart features.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 2,
+    "Size": 1200,
+    "Amenities": [
+      "Pool",
+      "Gym",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    ],
+    "Status": "Booked",
+    "PropertyID": "208095310a58c9c021659590",
+    "CreatedAt": "2026-06-02T10:54:35.611Z",
+    "createdAt": "2026-06-02T10:54:35.611Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Unapproved Property",
+    "Description": "Should not be allowed",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 1000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 1,
+    "Size": 500,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "68deef341069b4da87ae238a",
+    "CreatedAt": "2026-06-02T11:07:40.310Z",
+    "createdAt": "2026-06-02T11:07:40.310Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Austin Tech Loft Penthouse",
+    "Description": "Beautiful penthouse with pool, gym and smart features.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 2,
+    "Size": 1200,
+    "Amenities": [
+      "Pool",
+      "Gym",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    ],
+    "Status": "Booked",
+    "PropertyID": "b860c2910ae93ce61de60e4d",
+    "CreatedAt": "2026-06-02T11:07:40.451Z",
+    "createdAt": "2026-06-02T11:07:40.451Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Unapproved Property",
+    "Description": "Should not be allowed",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 1000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 1,
+    "Size": 500,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "ff0bf6cac14abf91dca18430",
+    "CreatedAt": "2026-06-02T11:11:13.162Z",
+    "createdAt": "2026-06-02T11:11:13.162Z"
+  },
+  {
+    "OwnerID": "b9012d3c93945494308873e2",
+    "Title": "Austin Tech Loft Penthouse",
+    "Description": "Beautiful penthouse with pool, gym and smart features.",
+    "Location": "Gachibowli, Hyderabad",
+    "RentAmount": 3000,
+    "PropertyType": "Apartment",
+    "FurnishingStatus": "Furnished",
+    "Bedrooms": 2,
+    "Size": 1200,
+    "Amenities": [
+      "Pool",
+      "Gym",
+      "AC",
+      "Garage"
+    ],
+    "Images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+    ],
+    "Status": "Booked",
+    "PropertyID": "ee7865984cf9526f0d9d57fd",
+    "CreatedAt": "2026-06-02T11:11:13.309Z",
+    "createdAt": "2026-06-02T11:11:13.309Z"
+  },
+  {
+    "OwnerID": "f2422c791c3e6b633eb07db2",
+    "Title": "hyderabad telangana",
+    "Description": "No details provided.",
+    "Location": "hyderabad telangana",
+    "RentAmount": 7000,
+    "PropertyType": "Residential",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 2,
+    "Size": 1000,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "dfeefc06eeed8cb9543b358b",
+    "CreatedAt": "2026-06-02T11:14:41.727Z",
+    "createdAt": "2026-06-02T11:14:41.727Z"
+  },
+  {
+    "OwnerID": "f2422c791c3e6b633eb07db2",
+    "Title": "uppal",
+    "Description": "No details provided.",
+    "Location": "uppal",
+    "RentAmount": 15000,
+    "PropertyType": "Residential",
+    "AdType": "Rent",
+    "Address": "uppal",
+    "OwnerContact": "123456789",
+    "Amount": 15000,
+    "AdditionalDetails": "No details provided.",
+    "FurnishingStatus": "Unfurnished",
+    "Bedrooms": 2,
+    "Size": 1000,
+    "Amenities": [],
+    "Images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "Status": "Available",
+    "PropertyID": "471bf8caed8e5cf680e96d55",
+    "CreatedAt": "2026-06-05T11:31:13.342Z",
+    "createdAt": "2026-06-05T11:31:13.342Z"
+  }
+]

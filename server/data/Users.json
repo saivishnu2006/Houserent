@@ -1,0 +1,93 @@
+[
+  {
+    "Name": "Platform Administrator",
+    "Email": "admin@househunt.com",
+    "Phone": "1-800-ADMIN-HH",
+    "Password": "$2a$10$lJ9UTqR/kQyZlhbDUzAXX.LGXlr2pXEmrVolJTIOIGEKclExO5pK2",
+    "UserType": "Admin",
+    "CurrentLocation": "Bengaluru, Karnataka",
+    "ProfileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80",
+    "IsApproved": true,
+    "UserID": "49519bea79147d337dcb869d",
+    "CreatedAt": "2026-06-01T16:08:33.613Z",
+    "createdAt": "2026-06-01T16:08:33.613Z"
+  },
+  {
+    "Name": "Alexander Wright",
+    "Email": "landlord@househunt.com",
+    "Phone": "415-555-0199",
+    "Password": "$2a$10$DkQ1YH7rvOHGRx6pprPg9.lV4sZ4s/hgVDYsAab5E1SNvyW/.9sXS",
+    "UserType": "Landlord",
+    "CurrentLocation": "Mumbai, Maharashtra",
+    "ProfileImage": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&q=80",
+    "IsApproved": true,
+    "UserID": "f2422c791c3e6b633eb07db2",
+    "CreatedAt": "2026-06-01T16:08:33.698Z",
+    "createdAt": "2026-06-01T16:08:33.698Z"
+  },
+  {
+    "Name": "John Tenant",
+    "Email": "john@renter.com",
+    "Phone": "555-666-7777",
+    "Password": "$2a$10$4Nrdu6WmWWVxDu3HYZRrg.GnJH.Yn/3i2ArIsk39ZLU5cSYdpJ5nK",
+    "UserType": "Tenant",
+    "ProfileImage": "",
+    "CurrentLocation": "Delhi",
+    "IsApproved": true,
+    "UserID": "88d83daf28574631a1be6313",
+    "CreatedAt": "2026-06-01T16:08:33.895Z",
+    "createdAt": "2026-06-01T16:08:33.895Z"
+  },
+  {
+    "Name": "Emma Landlord",
+    "Email": "emma@owner.com",
+    "Phone": "555-222-3333",
+    "Password": "$2a$10$t0ZQ5FY4IEwonIBtue4HaOudEC0KZ.ZDZbGaKy3OuCFLVElIv4LtK",
+    "UserType": "Landlord",
+    "ProfileImage": "",
+    "CurrentLocation": "Gachibowli, Hyderabad",
+    "IsApproved": true,
+    "UserID": "3e31373f60bfea8e8392e51b",
+    "CreatedAt": "2026-06-01T16:08:34.063Z",
+    "createdAt": "2026-06-01T16:08:34.063Z"
+  },
+  {
+    "Name": "Test Landlord",
+    "Email": "test_landlord@househunt.com",
+    "Phone": "512-555-0100",
+    "Password": "$2a$10$VSenGqGuNblpkHPRDJlz6uGUR9UZAbE1EmHTdPeot5QeES3S4VB7q",
+    "UserType": "Landlord",
+    "ProfileImage": "https://images.unsplash.com/photo-1534528741775-53994a69daeb",
+    "CurrentLocation": "Gachibowli, Hyderabad",
+    "IsApproved": true,
+    "UserID": "b9012d3c93945494308873e2",
+    "CreatedAt": "2026-06-01T17:41:25.232Z",
+    "createdAt": "2026-06-01T17:41:25.232Z"
+  },
+  {
+    "Name": "Test Tenant",
+    "Email": "test_tenant@househunt.com",
+    "Phone": "512-555-0111",
+    "Password": "$2a$10$SbTi5e1borVmExBFDgmET.TTSrF5a9B6Kl/zE38vHvyYiSkkqU6ty",
+    "UserType": "Tenant",
+    "ProfileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+    "CurrentLocation": "Gachibowli, Hyderabad",
+    "IsApproved": true,
+    "UserID": "0ea2fa7f0499347aea80b3f3",
+    "CreatedAt": "2026-06-01T17:41:25.337Z",
+    "createdAt": "2026-06-01T17:41:25.337Z"
+  },
+  {
+    "Name": "ABCDEF",
+    "Email": "abcd@gmail.com",
+    "Phone": "987654321",
+    "Password": "$2a$10$aRq6bl08CzOh5/VY9Mz73OULU3sCi4i939PqFXup.vTvx5aQkCxPS",
+    "UserType": "Tenant",
+    "ProfileImage": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80",
+    "CurrentLocation": "lb nagar",
+    "IsApproved": true,
+    "UserID": "25d17a3fa02022ef38dfaf52",
+    "CreatedAt": "2026-06-05T11:34:21.046Z",
+    "createdAt": "2026-06-05T11:34:21.046Z"
+  }
+]
